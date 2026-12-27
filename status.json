@@ -1,10 +1,10 @@
 {
- "an": true,
- "text": "",
+ "an": false,
+ "text": "Test",
  "bis": null,
  "nachricht": null,
  "mods_aus": [],
  "versionen_aus": [],
  "neu": null,
- "t": 1798402204350
+ "t": 1798403303133
 }
