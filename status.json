@@ -2,13 +2,9 @@
  "an": false,
  "text": "Test",
  "bis": null,
- "nachricht": {
-  "text": "Müsste aus sein skinny",
-  "art": "wichtig",
-  "id": 1798403507199
- },
+ "nachricht": null,
  "mods_aus": [],
  "versionen_aus": [],
  "neu": null,
- "t": 1798403507199
+ "t": 1798403526280
 }
