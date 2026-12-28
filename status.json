@@ -2,9 +2,13 @@
  "an": true,
  "text": "",
  "bis": null,
- "nachricht": null,
+ "nachricht": {
+  "text": "Heute Abend gehen alle Kolibri Server offline da sich Leute zugriff gewährt haben",
+  "art": "wichtig",
+  "id": 1798455275993
+ },
  "mods_aus": [],
  "versionen_aus": [],
  "neu": null,
- "t": 1798454565886
+ "t": 1798455275993
 }
