@@ -1,5 +1,5 @@
 {
- "an": true,
+ "an": false,
  "text": "",
  "bis": null,
  "nachricht": {
@@ -10,5 +10,5 @@
  "mods_aus": [],
  "versionen_aus": [],
  "neu": null,
- "t": 1798455275993
+ "t": 1798618548418
 }
